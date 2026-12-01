@@ -1,7 +1,7 @@
 {
-  "version": "1.5.12",
-  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.12.exe",
-  "sha256": "30caddfd67afaca35b6b96b208e9cb051543cd2ed80fe403115d9e25299da6da",
-  "size": 5090816,
-  "notes": "Bản 1.5.12: thêm tự cập nhật qua GitHub; giữ nguyên mọi tính năng 1.5.11."
+  "version": "1.5.13",
+  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.13.exe",
+  "sha256": "3703c5e802589375928e48a7aca154652a267dc357c418bf26cb702226d6bcd0",
+  "size": 5091328,
+  "notes": "Bản 1.5.13: thêm bộ lọc Xã/Thôn + bảng danh sách tổ trong mục Quản lý Tổ / Thôn; giữ nguyên mọi tính năng 1.5.12."
 }
