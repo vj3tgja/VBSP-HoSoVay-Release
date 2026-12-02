@@ -1,7 +1,7 @@
 {
-  "version": "1.5.14",
-  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.14.exe",
-  "sha256": "77e85aa0c2c781d5d3ec8d65bd228662d20b2f4dd6c97c953f7011660e6de8e8",
-  "size": 5094400,
-  "notes": "Bản 1.5.14: thêm khu vực Việc hội cần làm đọc từ tab ViecCanLam của Google Sheet; giữ nguyên mọi tính năng 1.5.13."
+  "version": "1.5.23",
+  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.23.exe",
+  "sha256": "88f2c1551a99d90022341398d9430e33ed8ec505dfcd71736a9660f6fd087d02",
+  "size": 6349312,
+  "notes": "Bản 1.5.23: chỉ tạo Giấy ủy quyền khi khách có thành viên cùng hộ; doanh thu mục 4 tự tính theo tỷ lệ lãi dự kiến (mặc định 20%); Giới tính + Địa chỉ thường trú vào phần bổ sung GQVL; Mẫu 01/GQVL xóa khối Ghi chú (1)–(7)."
 }
