@@ -1,7 +1,7 @@
 {
-  "version": "1.5.23",
-  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.23.exe",
-  "sha256": "88f2c1551a99d90022341398d9430e33ed8ec505dfcd71736a9660f6fd087d02",
-  "size": 6349312,
-  "notes": "Bản 1.5.23: chỉ tạo Giấy ủy quyền khi khách có thành viên cùng hộ; doanh thu mục 4 tự tính theo tỷ lệ lãi dự kiến (mặc định 20%); Giới tính + Địa chỉ thường trú vào phần bổ sung GQVL; Mẫu 01/GQVL xóa khối Ghi chú (1)–(7)."
+  "version": "1.5.28",
+  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.28.exe",
+  "sha256": "ab73f35dabfc17be5c67c21aaa7c59319428091bcc0684916a717d17e33cfbe0",
+  "size": 50652672,
+  "notes": "Bản 1.5.28: OCR tiếng Việt thay quét mã QR (mục Chụp và in CCCD gộp quét + cắt + in, nút X đỏ ở góc ảnh để xóa ảnh đã cắt); nút Mẫu xác nhận mở thẳng Word; bảng III thêm Thôn/Xã/Hội; sửa trực tiếp tổ/thôn/hội; DTTS&MN đủ số liệu + ô chọn hạng mục (SXKD/Đất ở/Đất sản xuất); NS&VSMT chọn kỳ hạn 12–60 tháng."
 }
