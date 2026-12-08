@@ -1,7 +1,7 @@
 {
-  "version": "1.5.28",
-  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.28.exe",
-  "sha256": "ab73f35dabfc17be5c67c21aaa7c59319428091bcc0684916a717d17e33cfbe0",
-  "size": 50652672,
-  "notes": "Bản 1.5.28: OCR tiếng Việt thay quét mã QR (mục Chụp và in CCCD gộp quét + cắt + in, nút X đỏ ở góc ảnh để xóa ảnh đã cắt); nút Mẫu xác nhận mở thẳng Word; bảng III thêm Thôn/Xã/Hội; sửa trực tiếp tổ/thôn/hội; DTTS&MN đủ số liệu + ô chọn hạng mục (SXKD/Đất ở/Đất sản xuất); NS&VSMT chọn kỳ hạn 12–60 tháng."
+  "version": "1.5.34",
+  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.34.exe",
+  "sha256": "a72c5caf08b89bce0f4ab42c841cceb057dbedac9f56a3e56a8288a1973d02f6",
+  "size": 50655232,
+  "notes": "Bản 1.5.34: OCR tiếng Việt thay quét mã QR (mục Chụp và in CCCD gộp quét + cắt + in, nút X đỏ ở góc ảnh để xóa ảnh đã cắt); nút Mẫu xác nhận mở thẳng Word; bảng III thêm Thôn/Xã/Hội; sửa trực tiếp tổ/thôn/hội; DTTS&MN đủ số liệu + ô chọn hạng mục (SXKD/Đất ở/Đất sản xuất); NS&VSMT chọn kỳ hạn 12–60 tháng."
 }
