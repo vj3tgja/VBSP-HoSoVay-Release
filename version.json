@@ -1,7 +1,7 @@
 {
-  "version": "1.5.35",
-  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.35.exe",
-  "sha256": "4a0889db85b5dc39272070d7e911ac0188d86678f9cc33883edcbc37c9066582",
-  "size": 50655232,
-  "notes": "Bản 1.5.35: cập nhật mẫu Giấy Ủy Quyền mới nhất (chỉnh độ rộng cột bảng ký tên); màn hình cập nhật hiển thị tiến trình thật (thanh tiến trình + % + số MB đã tải/tổng MB, qua các bước tải → kiểm tra → cài đặt)."
+  "version": "1.5.36",
+  "url": "https://raw.githubusercontent.com/vj3tgja/VBSP-HoSoVay-Release/main/releases/Tao-Ho-So-Vay-Von-VBSP-1.5.36.exe",
+  "sha256": "dd2eff64c173809f2ba773e51f87150938aba6e00a4b8dc94f93681336e9337a",
+  "size": 50602496,
+  "notes": "Bản 1.5.36: thay banner đầu ứng dụng bằng banner Tết 2027."
 }
